@@ -22,6 +22,9 @@
                     <h2 class="post-author">@<%= post.username %></h2>
                     <p class="post-content"><%= post.content %></p>
                     <a class="button view-button" href="/posts/<%= post.id %>">View post</a>
+                    <form action="/posts/<%= post.id %>?_method=DELETE" method="POST">
+                        <button class="button view-button" type="submit">Delete post</button>
+                    </form>
                 </article>
             <% } %>
         </section>

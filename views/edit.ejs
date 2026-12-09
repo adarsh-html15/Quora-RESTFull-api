@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit post | Quora</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="page form-page">
+    <header class="page-header">
+      <div>
+        <h1>Edit your post</h1>
+        <p class="subtitle">Update the username or post content.</p>
+      </div>
+    </header>
+
+    <form class="form-card" method="POST" action="/posts/<%= post.id %>?_method=PATCH">
+      <label for="username">Username</label>
+      <input id="username" type="text" name="username" value="<%= post.username %>" required>
+
+      <label for="content">Your post</label>
+      <textarea id="content" name="content" required><%= post.content %></textarea>
+
+      <button type="submit">Save changes</button>
+    </form>
+    <a class="back-link" href="/posts/<%= post.id %>">&larr; Cancel and return to post</a>
+  </main>
+</body>
+</html>
