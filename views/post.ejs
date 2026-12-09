@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Post by @<%= post.username %> | Quora</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="page detail-page">
+    <header class="page-header">
+      <div>
+        <p class="subtitle">Post details</p>
+        <h1>@<%= post.username %></h1>
+      </div>
+    </header>
+
+    <article class="post-card detail-card">
+      <p class="post-content"><%= post.content %></p>
+    </article>
+
+    <a class="back-link" href="/posts">&larr; Back to all posts</a>
+  </main>
+</body>
+</html>

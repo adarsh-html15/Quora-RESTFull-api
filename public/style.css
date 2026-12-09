@@ -1,0 +1,170 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #a0a0a1;
+  color: #000000;
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  width: min(760px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 56px 0;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+}
+
+.subtitle {
+  margin: 8px 0 0;
+  color: #ff0000;
+}
+
+.button,
+button {
+  display: inline-block;
+  border: 0;
+  border-radius: 8px;
+  padding: 11px 16px;
+  background: #000000;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 150ms ease, transform 150ms ease;
+}
+
+.button:hover,
+button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.post-list {
+  display: grid;
+  gap: 16px;
+}
+
+.post-card,
+.form-card {
+  border: 1px solid #e3e7ef;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 5px 18px rgba(30, 45, 75, 0.06);
+}
+
+.post-card {
+  padding: 20px 22px;
+}
+
+.post-author {
+  margin: 0 0 10px;
+  color: #2563eb;
+  font-size: 1rem;
+}
+
+.post-content {
+  margin: 0;
+  color: #414958;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.view-button {
+  margin-top: 16px;
+  padding: 9px 13px;
+  font-size: 0.9rem;
+}
+
+.detail-page {
+  width: min(640px, calc(100% - 32px));
+}
+
+.detail-card {
+  padding: 26px;
+}
+
+.form-page {
+  width: min(480px, calc(100% - 32px));
+}
+
+.form-card {
+  padding: 26px;
+}
+
+.form-card label {
+  display: block;
+  margin: 0 0 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.form-card input,
+.form-card textarea {
+  display: block;
+  width: 100%;
+  margin: 0 0 18px;
+  border: 1px solid #ccd3df;
+  border-radius: 8px;
+  padding: 12px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+}
+
+.form-card textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.form-card input:focus,
+.form-card textarea:focus {
+  border-color: #2563eb;
+  outline: 3px solid rgba(37, 99, 235, 0.14);
+}
+
+.form-card button {
+  width: 100%;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 18px;
+  color: #4b5563;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: #1d4ed8;
+}
+
+@media (max-width: 520px) {
+  .page {
+    padding: 36px 0;
+  }
+
+  .page-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .form-card {
+    padding: 20px;
+  }
+}

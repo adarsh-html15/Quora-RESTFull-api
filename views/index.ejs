@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posts | Quora</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body class="posts-page">
+    <main class="page">
+        <header class="page-header">
+            <div>
+                <h1>Welcome to Quora!</h1>
+                <p class="subtitle">Thoughts and conversations from the community.</p>
+            </div>
+            <a class="button" href="/posts/new">Create a post</a>
+        </header>
+
+        <section class="post-list" aria-label="Posts">
+            <% for (let post of posts) { %>
+                <article class="post-card">
+                    <h2 class="post-author">@<%= post.username %></h2>
+                    <p class="post-content"><%= post.content %></p>
+                    <a class="button view-button" href="/posts/<%= post.id %>">View post</a>
+                </article>
+            <% } %>
+        </section>
+    </main>
+</body>
+</html>

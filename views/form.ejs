@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create a post</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="page form-page">
+    <header class="page-header">
+      <div>
+        <h1>Create a post</h1>
+        <p class="subtitle">Share what's on your mind.</p>
+      </div>
+    </header>
+
+    <form class="form-card" method="post" action="/posts">
+      <label for="username">Username</label>
+      <input id="username" type="text" name="username" placeholder="Your name" required>
+
+      <label for="content">Your post</label>
+      <textarea id="content" name="content" rows="4" placeholder="Write something..." required></textarea>
+
+      <button type="submit">Publish post</button>
+    </form>
+    <a class="back-link" href="/posts">&larr; Back to all posts</a>
+  </main>
+</body>
+</html>
